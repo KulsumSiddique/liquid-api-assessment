@@ -1,0 +1,333 @@
+{
+  "baseUrl": "https://blockstream.info/liquid/api",
+  "tool": "browser fetch() from a blockstream.info page, operated by Claude (AI assistant)",
+  "spacing": "at least 600 ms between requests",
+  "requests": [
+    {
+      "n": 1,
+      "at": "2026-12-23T06:44:46.452Z",
+      "method": "GET",
+      "path": "/block-height/3000009",
+      "status": 200,
+      "contentType": "text/plain",
+      "cacheControl": "public, max-age=157784630",
+      "body": "641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78"
+    },
+    {
+      "n": 2,
+      "at": "2026-12-23T06:44:47.324Z",
+      "method": "GET",
+      "path": "/block/641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=157784630",
+      "body": "{\"id\":\"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\"height\":3000009,\"version\":536870912,\"timestamp\":1724373967,\"tx_count\":3,\"size\":19718,\"weight\":27131,\"merkle_root\":\"6bd3c2488d33636100f3e3c6e5db00568916eac34c013789edfff44670c37d9e\",\"previousblockhash\":\"e7c5533db2a0146ba4c87d1b0288f6b94cb349043597bcdb08ba4c646f68868d\",\"mediantime\":1724373668,\"ext\":{\"current\":{\"signblockscript\":\"002080d1b9d14b8e1b47b70f07e33a43e1efe7a985c683f1f19ddf4951b1d7c6d04c\",\"signblock_witness_limit\":1325,\"elided_root\":\"0560eebb6723d8ebd57468c7f6994e29cc2931a08b03ff622517f3f13eaa4057\"},\"proposed\":{},\"signblock_witness\":[]}}",
+      "note": "ext.current is complete; the 15-entry ext.signblock_witness byte array is replaced by [] here"
+    },
+    {
+      "n": 3,
+      "at": "2026-12-23T06:44:48.195Z",
+      "method": "GET",
+      "path": "/block/641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78/txids",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=157784630",
+      "body": "[\"c7a70320b88100268295ed90b484644e34c232528385e537c6d1eb8262ba0da6\",\"5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c94b7\",\"8b323c5f9945c3ab98e23226b54a834104db0bcedaba6bd84f4045e845be83e2\"]"
+    },
+    {
+      "n": 4,
+      "at": "2026-12-23T06:44:49.097Z",
+      "method": "GET",
+      "path": "/tx/5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c94b7/status",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=157784630",
+      "body": "{\"confirmed\":true,\"block_height\":3000009,\"block_hash\":\"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\"block_time\":1724373967}"
+    },
+    {
+      "n": 5,
+      "at": "2026-12-23T06:44:49.958Z",
+      "method": "GET",
+      "path": "/blocks/tip/height",
+      "status": 200,
+      "contentType": "text/plain",
+      "cacheControl": "public, max-age=10",
+      "body": "4200644"
+    },
+    {
+      "n": 6,
+      "at": "2026-12-23T06:44:51.396Z",
+      "method": "GET",
+      "path": "/tx/5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c94b7",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=157784630",
+      "body": "{\"txid\":\"5ce71ca4d9d674cd27e33fda434914fc84f8390ae79c578989b3e6b95f7c94b7\",\"version\":2,\"locktime\":3000007,\"vin\":[{\"txid\":\"8cb6457e4057173a0bf402622b817532b0dc572f931717e91d94275cae3a9151\",\"vout\":0,\"prevout\":{\"scriptpubkey\":\"0014cfced498efd7fb537faf8f208834131f2455b675\",\"scriptpubkey_asm\":\"OP_0 OP_PUSHBYTES_20 cfced498efd7fb537faf8f208834131f2455b675\",\"scriptpubkey_type\":\"v0_p2wpkh\",\"scriptpubkey_address\":\"ex1qel8dfx806la4xla03usgsdqnruj9tdn455v69z\",\"valuecommitment\":\"08e86a8cb8c98541d423a8208a9aefc221b66128b16df70cc8aed958c004edd83f\",\"assetcommitment\":\"0ac280c777895c401e8e6d99de4ba0f9b4e08457b093a84a5eff2058f5982ebec3\"},\"scriptsig\":\"\",\"scriptsig_asm\":\"\",\"witness\":[\"3044022055fc30b9c91e188e7b6f1aab84c32655f5b150e138f353269b40dd1cec50df3b022049e329df6b8df83c0d7fac0e86c53e3693614c774071784d33e52095f0e1240401\",\"0328c1392ab2e16d8c4e0ecf356481b1e865363bd67da91ae71ae3c38c3c0a8457\"],\"is_coinbase\":false,\"sequence\":4294967293,\"is_pegin\":false}],\"vout\":[{\"scriptpubkey\":\"001441e4a2a03da8cc6fa1522bef6ba30dd382335ca3\",\"scriptpubkey_asm\":\"OP_0 OP_PUSHBYTES_20 41e4a2a03da8cc6fa1522bef6ba30dd382335ca3\",\"scriptpubkey_type\":\"v0_p2wpkh\",\"scriptpubkey_address\":\"ex1qg8j29gpa4rxxlg2j90hkhgcd6wprxh9r6e04k5\",\"valuecommitment\":\"089a0ddc3dc1e91a36f3998cc319a1fc67e0f916ac3f1d6e428100569f16bb791c\",\"assetcommitment\":\"0a96405ac0008b6de877506b9d91cde9af8bed969548ffe3a6e933ce4ee82a09fc\"},{\"scriptpubkey\":\"a9143297bff01d403c42ddc979a29297ecebeffd2dcb87\",\"scriptpubkey_asm\":\"OP_HASH160 OP_PUSHBYTES_20 3297bff01d403c42ddc979a29297ecebeffd2dcb OP_EQUAL\",\"scriptpubkey_type\":\"p2sh\",\"scriptpubkey_address\":\"Gmo2yau2xrVyQmP1kTJuHDTF2MkZZmFFy6\",\"valuecommitment\":\"0832f13fe1df0121db0052b040a57409cf2d14768fcfa8ab59eb182892b92e9b76\",\"assetcommitment\":\"0ad600abef935cba398689ad7339747e0e8d1207a3f8d15d073c09042bed7ef5dd\"},{\"scriptpubkey\":\"\",\"scriptpubkey_asm\":\"\",\"scriptpubkey_type\":\"fee\",\"value\":249,\"asset\":\"6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d\"}],\"size\":8943,\"weight\":9966,\"fee\":249,\"status\":{\"confirmed\":true,\"block_height\":3000009,\"block_hash\":\"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\"block_time\":1724373967}}"
+    },
+    {
+      "n": 7,
+      "at": "2026-12-23T06:44:52.805Z",
+      "method": "GET",
+      "path": "/block/not-a-hash",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid hex string"
+    },
+    {
+      "n": 8,
+      "at": "2026-12-23T06:44:53.665Z",
+      "method": "GET",
+      "path": "/block/641d48c6",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid hex string"
+    },
+    {
+      "n": 9,
+      "at": "2026-12-23T06:44:54.537Z",
+      "method": "GET",
+      "path": "/tx/zzzz",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid hex string"
+    },
+    {
+      "n": 10,
+      "at": "2026-12-23T06:44:55.409Z",
+      "method": "GET",
+      "path": "/block-height/abc",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid number"
+    },
+    {
+      "n": 11,
+      "at": "2026-12-23T06:44:56.281Z",
+      "method": "GET",
+      "path": "/block-height/-1",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid number"
+    },
+    {
+      "n": 12,
+      "at": "2026-12-23T06:44:57.151Z",
+      "method": "GET",
+      "path": "/block/0000000000000000000000000000000000000000000000000000000000000001",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "Block not found"
+    },
+    {
+      "n": 13,
+      "at": "2026-12-23T06:44:58.008Z",
+      "method": "GET",
+      "path": "/tx/0000000000000000000000000000000000000000000000000000000000000001",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "Transaction not found"
+    },
+    {
+      "n": 14,
+      "at": "2026-12-23T06:44:58.868Z",
+      "method": "GET",
+      "path": "/tx/0000000000000000000000000000000000000000000000000000000000000001/status",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=10",
+      "body": "{\"confirmed\":false}"
+    },
+    {
+      "n": 15,
+      "at": "2026-12-23T06:44:59.739Z",
+      "method": "GET",
+      "path": "/block-height/999999999",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "Block not found"
+    },
+    {
+      "n": 16,
+      "at": "2026-12-23T06:45:09.050Z",
+      "method": "GET",
+      "path": "/tx/zzzz/status",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid hex string"
+    },
+    {
+      "n": 17,
+      "at": "2026-12-23T06:45:09.925Z",
+      "method": "GET",
+      "path": "/tx/0000000000000000000000000000000000000000000000000000000000000002/status",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=10",
+      "body": "{\"confirmed\":false}"
+    },
+    {
+      "n": 18,
+      "at": "2026-12-23T06:45:10.779Z",
+      "method": "GET",
+      "path": "/block/0000000000000000000000000000000000000000000000000000000000000001/status",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=10",
+      "body": "{\"in_best_chain\":false,\"height\":null,\"next_best\":null}"
+    },
+    {
+      "n": 19,
+      "at": "2026-12-23T06:45:11.653Z",
+      "method": "GET",
+      "path": "/block/0000000000000000000000000000000000000000000000000000000000000001/txids",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "Block not found"
+    },
+    {
+      "n": 20,
+      "at": "2026-12-23T06:45:12.508Z",
+      "method": "GET",
+      "path": "/block/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid hex string"
+    },
+    {
+      "n": 21,
+      "at": "2026-12-23T06:45:13.395Z",
+      "method": "GET",
+      "path": "/tx/641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "Transaction not found"
+    },
+    {
+      "n": 22,
+      "at": "2026-12-23T06:45:14.253Z",
+      "method": "GET",
+      "path": "/block/641D48C6CB93500D1773A8CEB9BDF6766AA921A43B30E77CACD01BF3CDE97E78",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=157784630",
+      "body": "{\"id\":\"641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78\",\"height\":3000009,\"version\":536870912,\"timestamp\":1724373967,\"tx_count\":3,\"size\":19718,\"weight\":27131,\"merkle_root\":\"6bd3c2488d33636100f3e3c6e5db00568916eac34c013789edfff44670c37d9e\",\"previousblockhash\":\"e7c5533db2a0146ba4c87d1b",
+      "note": "excerpt: first 300 characters"
+    },
+    {
+      "n": 23,
+      "at": "2026-12-23T06:45:15.131Z",
+      "method": "GET",
+      "path": "/block-height/99999999999999999999999",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid number"
+    },
+    {
+      "n": 24,
+      "at": "2026-12-23T06:45:16.010Z",
+      "method": "GET",
+      "path": "/block/641d48c6cb93500d1773a8ceb9bdf6766aa921a43b30e77cacd01bf3cde97e78/status",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=157784630",
+      "body": "{\"in_best_chain\":true,\"height\":3000009,\"next_best\":\"fe94cd906457ce77c57075f5fc98f7ae1565c91fced005822e49faf0e4c19ff1\"}"
+    },
+    {
+      "n": 25,
+      "at": "2026-12-23T06:46:22.302Z",
+      "method": "GET",
+      "path": "/asset/6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d",
+      "status": 200,
+      "contentType": "application/json",
+      "body": "{\"asset_id\":\"6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d\",\"chain_stats\":{\"tx_count\":130308,\"peg_in_count\":118862,\"peg_in_amount\":1929014276097,\"peg_out_count\":10500,\"peg_out_amount\":1814975356187,\"burn_count\":993,\"burned_amount\":1030319475},\"mempool_stats\":{\"tx_count\":1,\"peg_in_count\":0,\"peg_in_amount\":0,\"peg_out_count\":1,\"peg_out_amount\":253501088,\"burn_count\":0,\"burned_amount\":0}}",
+      "note": "cache-control was not recorded"
+    },
+    {
+      "n": 26,
+      "at": "2026-12-23T06:46:23.698Z",
+      "method": "GET",
+      "path": "/asset/0000000000000000000000000000000000000000000000000000000000000001",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "Asset id not found"
+    },
+    {
+      "n": 27,
+      "at": "2026-12-23T06:46:24.567Z",
+      "method": "GET",
+      "path": "/asset/zzzz",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "Invalid hex string"
+    },
+    {
+      "n": 28,
+      "at": "2026-12-23T06:46:25.424Z",
+      "method": "GET",
+      "path": "/asset/6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d/supply/notaformat",
+      "status": 404,
+      "contentType": "text/plain",
+      "body": "endpoint does not exist \"/asset/6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d/supply/notaformat\"",
+      "note": "cache-control was not recorded"
+    },
+    {
+      "n": 29,
+      "at": "2026-12-23T06:53:03.019Z",
+      "method": "GET",
+      "path": "/assets/registry?limit=1",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "no-store",
+      "body": "[{\"asset_id\":\"116f29be023445a6fa2db5ccbee1943546b1f23f291f21a328825bd9e2250e54\",",
+      "note": "excerpt; full body not saved; x-total-results: 14237"
+    },
+    {
+      "n": 30,
+      "at": "2026-12-23T06:53:04.461Z",
+      "method": "GET",
+      "path": "/assets/registry?sort_field=bogus",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "invalid sort field"
+    },
+    {
+      "n": 31,
+      "at": "2026-12-23T06:53:05.326Z",
+      "method": "GET",
+      "path": "/assets/registry?sort=name_asc&sort_dir=asc",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "cannot combine sort with sort_field or sort_dir"
+    },
+    {
+      "n": 32,
+      "at": "2026-12-23T06:53:06.185Z",
+      "method": "GET",
+      "path": "/assets/registry?asset_id=zzzz",
+      "status": 400,
+      "contentType": "text/plain",
+      "body": "invalid asset_id: expected 1 to 64 hexadecimal characters"
+    },
+    {
+      "n": 33,
+      "at": "2026-12-23T06:53:07.041Z",
+      "method": "GET",
+      "path": "/assets/registry?limit=101",
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "no-store",
+      "body": "[{\"asset_id\":\"116f29be023445a6fa2db5ccbee1943546b1f23f291f21a328825bd9e2250e54\",",
+      "note": "excerpt; full body not saved (263240 characters)"
+    },
+    {
+      "n": 34,
+      "at": "2026-12-23T06:53:09.992Z",
+      "method": "GET",
+      "path": "/asset/6f0279e9ed041c3d710a9f57d0c02928416460c4b722ae3457a11eec381c526d/supply",
+      "status": 200,
+      "contentType": "text/plain",
+      "cacheControl": "public, max-age=10",
+      "body": "112755099347"
+    }
+  ]
+}
